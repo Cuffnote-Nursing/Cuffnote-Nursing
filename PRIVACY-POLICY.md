@@ -1,6 +1,6 @@
 # Cuffnote Privacy Policy
 
-*Effective October 3, 2026 · version 2026-10-03*
+*Effective December 17, 2026 · version 2026-12-17*
 
 > **Study aid only.** Cuffnote is a study aid only. It is not medical advice and must never be used to care for a real patient. Content can be wrong, simplified or out of date, so always verify it against credible, current sources: your instructors, textbooks, facility policies and official drug references.
 
@@ -9,12 +9,13 @@
 - You can use Cuffnote **without an account**. Your progress then stays on your own device and we never receive it.
 - If you **create an account**, we store your email address, an optional first name and your study progress so you can restore it on any device.
 - We do **not** sell your data, show ads or use analytics or tracking tools.
+- **Cuffnote Premium** is an optional subscription bought through **Google Play**. Google handles the payment; we never see your card or bank details.
 - You can **permanently delete your account and cloud data** yourself at any time inside the app.
 - Never enter patient information anywhere in Cuffnote.
 
 ## 1. Who we are
 
-Cuffnote is an independent study app ("we", "us"). We are not a school, employer, hospital or testing body. You can reach us at [cuffnoteapp@gmail.com](mailto:cuffnoteapp@gmail.com).
+Cuffnote is an independent study app published by **Cuffnote LLC**, a limited liability company organized in Arizona, USA ("Cuffnote", "we", "us"). We are not a school, employer, hospital or testing body. You can reach us at [cuffnoteapp@gmail.com](mailto:cuffnoteapp@gmail.com).
 
 ## 2. What we collect
 
@@ -30,17 +31,29 @@ Cuffnote is an independent study app ("we", "us"). We are not a school, employer
 
 **AI tutor.** When you use the AI features, what you type (and any picture you choose to send) goes **straight from your device to the AI provider you selected** (OpenRouter, Google Gemini, Groq, OpenAI/ChatGPT, Anthropic/Claude, or another OpenAI-compatible service whose address you enter) using your own account or key. We do not receive, see or store it, and your key stays on your device. Those providers have their own terms and may charge your account; free models and free tiers may log requests or use them to improve their systems. Do not send personal or patient information.
 
+**Cuffnote Premium (subscriptions).** Premium is sold and billed by **Google Play** under your Google account. Google collects your payment details and processes the payment under the [Google Privacy Policy](https://policies.google.com/privacy); we never receive your card number, bank details or billing address. From Google Play we receive:
+
+- **on your device:** whether your subscription is active, pending or ended, and the price and free-trial offer shown to you. The app keeps this on your device to unlock Premium; it is not uploaded to your Cuffnote account;
+- **in our Google Play developer account:** order and sales records, such as the order number, the product, price, taxes, dates, status (for example trial, renewed, cancelled or refunded) and the general location of the purchase (such as country, state or province and postal code). We use these for accounting, taxes, refunds and support.
+
+Your free-plan counts (how many free questions, flashcards and other items you used today) are kept only on your device.
+
+**Complimentary and tester access.** If we give your account free Premium (for example as an app tester or a store reviewer), we keep a short record in our database with your account ID or email address and whether the access is active. Only we can create or change these records.
+
 **What we do not collect:** advertising identifiers, location, contacts or microphone data. Cuffnote uses your camera or photo library only if you choose to add a picture for the ECG AI feature, and that picture goes only to the AI provider you picked.
 
 ## 3. How we use it
 
 To create and secure your account, store and sync your progress between your devices, send account emails (email verification and password reset), prevent abuse, and answer your requests. We do not use your data for advertising and we do not sell it or share it for marketing.
 
+If you subscribe, the subscription status is used on your device to unlock Premium, and Google Play's order records are used for accounting, taxes, refunds and customer support.
+
 ## 4. Who handles your data
 
 - **Google Firebase** (Authentication and Cloud Firestore) stores account and progress data for us as our service provider.
 - **The web host** that serves the Cuffnote app files may keep standard server logs (for example IP addresses).
 - **AI providers**, only when you choose to use the AI tutor, as described above.
+- **Google Play** (Google LLC) sells and bills Cuffnote Premium, processes payments and refunds, and shares order records with us as described above.
 - **Authorities**, only if the law requires us to share information.
 
 Your cloud data is stored in Google data centres, in the region chosen when the service was set up (the United States unless stated otherwise on our website). By creating an account you agree to this transfer and storage.
@@ -49,18 +62,21 @@ Your cloud data is stored in Google data centres, in the region chosen when the 
 
 Account data is kept until you delete your account. After deletion it is removed from our database straight away; Google may keep backups or logs for a limited period before they are overwritten. Data on your device stays until you sign out (signing out uploads your latest progress and then clears it from the device), clear the app's storage, or uninstall.
 
+Order and sales records from Google Play are kept as long as tax and accounting laws require (generally up to 7 years). A complimentary or tester access record is removed when the access ends, or within 30 days if you ask us.
+
 ## 6. Your choices and rights
 
 - **Delete:** in the app go to Settings, then Account, then Manage, then Delete account. This permanently deletes your login and your saved progress from our database. See "Deleting your account" below.
 - **Access and copy:** your progress is visible in the app, and Settings, then Back up, saves a copy of the data on your device. To get a copy of your cloud data, contact us.
 - **Correct or change:** you can change your progress and cards in the app; contact us to correct your email or name.
 - **Stop:** you can stop using the account at any time by signing out or deleting it.
+- **Cancel Premium:** cancel anytime in the Google Play Store app (tap your profile picture, then Payments and subscriptions, then Subscriptions). Deleting your Cuffnote account or uninstalling the app does **not** cancel a Google Play subscription.
 
 Depending on where you live (for example the EU, the UK or California) you may also have the right to access, port, correct or erase your data, to object to or restrict processing, and to complain to your data protection authority. We offer the same controls to everyone. We do not sell personal information.
 
 ## 7. Children
 
-Cuffnote is meant for nursing students and is not directed to children under 13. We do not knowingly collect information from children under 13. If you think a child has created an account, contact us and we will delete it.
+Cuffnote is meant for adult nursing students and is not directed to children. We do not knowingly collect information from children under 13. If you think a child has created an account, contact us and we will delete it.
 
 ## 8. Patient and health information
 
@@ -91,5 +107,7 @@ This **permanently** deletes your login (email, name and password) and your save
 **If you cannot use the app,** email [cuffnoteapp@gmail.com](mailto:cuffnoteapp@gmail.com) from the address you signed up with, with the subject "Delete my Cuffnote account". We will delete the account within 30 days.
 
 **What is deleted:** your account (email, name, login), your cloud progress record, and the consent record. **What may remain briefly:** backups or logs held by our service providers until they are overwritten. Data saved only on other devices you used stays there until you sign out, clear the app's storage or uninstall.
+
+**Subscriptions:** deleting your account does **not** cancel Cuffnote Premium. Cancel it in the Google Play Store app (Payments and subscriptions). Google Play's order records and any complimentary-access record are kept separately, as described in the Privacy Policy (section 5).
 
 See also the [Study Disclaimer](STUDY-DISCLAIMER.md).

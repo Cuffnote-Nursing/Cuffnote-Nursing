@@ -12,4 +12,6 @@ This **permanently** deletes your login (email, name and password) and your save
 
 **What is deleted:** your account (email, name, login), your cloud progress record, and the consent record. **What may remain briefly:** backups or logs held by our service providers until they are overwritten. Data saved only on other devices you used stays there until you sign out, clear the app's storage or uninstall.
 
+**Subscriptions:** deleting your account does **not** cancel Cuffnote Premium. Cancel it in the Google Play Store app (Payments and subscriptions). Google Play's order records and any complimentary-access record are kept separately, as described in the Privacy Policy (section 5).
+
 See also the [Privacy Policy](PRIVACY-POLICY.md).
