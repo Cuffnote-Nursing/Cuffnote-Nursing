@@ -1,6 +1,6 @@
 # Cuffnote Terms of Use
 
-*Effective December 22, 2026 · version 2026-12-22*
+*Effective December 23, 2026 · version 2026-12-23*
 
 > **Study aid only.** Cuffnote is a study aid only. It is not medical advice and must never be used to care for a real patient. Content can be wrong, simplified or out of date, so always verify it against credible, current sources: your instructors, textbooks, facility policies and official drug references.
 
