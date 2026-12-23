@@ -1,6 +1,6 @@
 # Cuffnote Terms of Use
 
-*Effective December 17, 2026 · version 2026-12-17*
+*Effective December 22, 2026 · version 2026-12-22*
 
 > **Study aid only.** Cuffnote is a study aid only. It is not medical advice and must never be used to care for a real patient. Content can be wrong, simplified or out of date, so always verify it against credible, current sources: your instructors, textbooks, facility policies and official drug references.
 
@@ -48,9 +48,9 @@ Cuffnote's content, design, software and name belong to Cuffnote LLC and are pro
 
 NCLEX is a registered trademark of the National Council of State Boards of Nursing (NCSBN). Google Play is a trademark of Google LLC. Cuffnote is not affiliated with or endorsed by them or by any school.
 
-## 7. AI tutor and other services
+## 7. AI features and other services
 
-The AI tutor connects to third-party AI providers using your own account or key. Their terms and prices apply, and you pay them directly. AI answers can be wrong, so verify them. We are not responsible for third-party services.
+The AI tutor and the AI features in My Notes connect to third-party AI providers using your own account or key. Their terms and prices apply, and you pay them directly. AI answers can be wrong, so verify them. We are not responsible for third-party services.
 
 ## 8. Changes
 
