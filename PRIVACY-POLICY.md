@@ -1,6 +1,6 @@
 # Cuffnote Privacy Policy
 
-*Effective December 22, 2026 · version 2026-12-22*
+*Effective December 23, 2026 · version 2026-12-23*
 
 > **Study aid only.** Cuffnote is a study aid only. It is not medical advice and must never be used to care for a real patient. Content can be wrong, simplified or out of date, so always verify it against credible, current sources: your instructors, textbooks, facility policies and official drug references.
 
@@ -33,6 +33,8 @@ Cuffnote is an independent study app published by **Cuffnote LLC**, a limited li
 **My Notes and the microphone.** The notes you write or speak are saved on your device and, if you have an account, in your account with the rest of your study progress. When you tap Speak, Cuffnote asks for permission to use the microphone and passes your voice to the **speech recognition service on your phone** to turn it into text. On some phones this happens on the device; on others the sound is sent to the company that provides the service, usually Google, under that company's privacy policy. In a web browser, the browser's own speech service is used in the same way. Cuffnote does not record, store or receive the sound, and it listens only while the Speak button is on. You can refuse or withdraw the permission in your phone's settings and type your notes instead.
 
 **AI tutor and AI features in My Notes.** When you use the AI features, what you type (and any picture you choose to send) goes **straight from your device to the AI provider you selected** (OpenRouter, Google Gemini, Groq, OpenAI/ChatGPT, Anthropic/Claude, or another OpenAI-compatible service whose address you enter) using your own account or key. We do not receive, see or store it, and your key stays on your device. Those providers have their own terms and may charge your account; free models and free tiers may log requests or use them to improve their systems. Do not send personal or patient information.
+
+**Reporting an AI answer.** If you tap Report under an AI answer, Cuffnote receives that answer, the question or note it was about, the reason you choose, any comment you add, the app version and the name of the AI service. You see all of it before you send it. We do not attach your name or email. We use reports only to fix or limit the AI features. Please never include patient information.
 
 **Cuffnote Premium (subscriptions).** Premium is sold and billed by **Google Play** under your Google account. Google collects your payment details and processes the payment under the [Google Privacy Policy](https://policies.google.com/privacy); we never receive your card number, bank details or billing address. From Google Play we receive:
 

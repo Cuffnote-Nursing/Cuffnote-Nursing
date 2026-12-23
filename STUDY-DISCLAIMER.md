@@ -1,6 +1,6 @@
 # Cuffnote Study Disclaimer
 
-*Effective December 22, 2026 · version 2026-12-22*
+*Effective December 23, 2026 · version 2026-12-23*
 
 ## Study aid only
 
